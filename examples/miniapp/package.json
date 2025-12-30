@@ -1,0 +1,25 @@
+{
+  "name": "tolk-flow-example",
+  "version": "1.0.0",
+  "description": "Example Telegram Mini App using Tolk-Flow",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "tolk-flow": "^0.1.0",
+    "@tonconnect/ui-react": "^2.0.0",
+    "@telegram-apps/sdk": "^1.0.0",
+    "@ton/core": "^0.56.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.0",
+    "vite": "^5.0.0",
+    "typescript": "^5.3.3",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0"
+  }
+}
